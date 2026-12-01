@@ -68,6 +68,12 @@ nav.scrolled{background:rgba(11,11,11,.92);backdrop-filter:blur(10px)}
 .grid .t{font:400 clamp(24px,2.6vw,34px)/1 Anton,Impact,sans-serif;text-transform:uppercase;margin-top:16px}
 .grid .mono{color:var(--soft);margin-top:6px;display:block}
 
+/* mixes */
+.mixes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.5vw,32px);list-style:none}
+.mixes img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;display:block;background:#161616}
+.mixes .t{font:400 clamp(24px,2.6vw,34px)/1 Anton,Impact,sans-serif;text-transform:uppercase;margin:16px 0 14px}
+.mixes iframe{width:100%;height:60px;border:0;display:block}
+
 /* about */
 .bio{font-size:clamp(20px,2.2vw,28px);line-height:1.45;max-width:40ch}
 
@@ -102,6 +108,7 @@ form button{background:none;border:0;color:var(--ink);cursor:pointer;padding:0 4
   .latest{grid-template-columns:minmax(0,1fr)}
   .foot .socials{margin-left:-12px}
   .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mixes{grid-template-columns:minmax(0,1fr)}
 }
 </style>
 </head>
@@ -113,6 +120,7 @@ form button{background:none;border:0;color:var(--ink);cursor:pointer;padding:0 4
     <button class="menu-btn mono" id="menuBtn" aria-expanded="false" aria-controls="links">Menu</button>
     <ul class="links mono" id="links">
       <li><a href="#music">Music</a></li>
+      <li><a href="#mixes">Mixes</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -167,7 +175,23 @@ form button{background:none;border:0;color:var(--ink);cursor:pointer;padding:0 4
     </div>
   </section>
 
-
+  <section id="mixes" style="padding-top:0">
+    <div class="wrap">
+      <div class="head"><h2>Mixes</h2><a class="mono" href="https://www.mixcloud.com/DJ___Nexus/" target="_blank" rel="noopener">All on Mixcloud &rarr;</a></div>
+      <ul class="mixes">
+        <li>
+          <img src="https://i.ibb.co/p6NTQgsT/Chat-GPT-Image-Jan-26-2026-at-04-39-51-PM.png" alt="High Energy Graduation Party Mix cover art" loading="lazy">
+          <div class="t">High Energy Graduation Party Mix</div>
+          <iframe title="High Energy Graduation Party Mix on Mixcloud" src="https://www.mixcloud.com/widget/iframe/?hide_cover=1&amp;mini=1&amp;light=0&amp;feed=%2FDJ___Nexus%2Fhigh-energy-graduation-party-mix%2F" loading="lazy" allow="autoplay"></iframe>
+        </li>
+        <li>
+          <img src="https://i.ibb.co/27KrLzz5/Chat-GPT-Image-Feb-1-2026-at-09-36-53-PM.png" alt="Tropical Beach Mix cover art" loading="lazy">
+          <div class="t">Tropical Beach Mix</div>
+          <iframe title="Tropical Beach Mix on Mixcloud" src="https://www.mixcloud.com/widget/iframe/?hide_cover=1&amp;mini=1&amp;light=0&amp;feed=%2FDJ___Nexus%2Ftropical-beach-mix%2F" loading="lazy" allow="autoplay"></iframe>
+        </li>
+      </ul>
+    </div>
+  </section>
 
   <section id="about">
     <div class="wrap">
