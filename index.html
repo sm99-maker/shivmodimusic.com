@@ -22,10 +22,10 @@ body{background:var(--bg);color:var(--ink);font:400 16px/1.6 Inter,system-ui,san
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
 .mono{font-family:'Space Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
-.wrap{max-width:1320px;margin:0 auto;padding:0 var(--pad)}
-section{padding:clamp(80px,11vw,150px) 0}
+.wrap{max-width:1140px;margin:0 auto;padding:0 var(--pad)}
+section{padding:clamp(64px,8vw,112px) 0}
 .head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:clamp(32px,5vw,56px)}
-h2{font:400 clamp(44px,7vw,96px)/.9 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.005em}
+h2{font:400 clamp(36px,4.6vw,62px)/.9 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.005em}
 .head .mono{color:var(--soft)}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border:1px solid var(--ink);font-family:'Space Mono',monospace;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;transition:background .2s,color .2s}
 .btn:hover{background:var(--ink);color:#000}
@@ -37,7 +37,7 @@ h2{font:400 clamp(44px,7vw,96px)/.9 Anton,Impact,sans-serif;text-transform:upper
 nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s}
 nav.scrolled{background:rgba(11,11,11,.92);backdrop-filter:blur(10px)}
 .navin{display:flex;align-items:center;justify-content:space-between;height:72px}
-.logo{font:400 26px/1 Anton,Impact,sans-serif;letter-spacing:.02em}
+.logo{font:400 22px/1 Anton,Impact,sans-serif;letter-spacing:.02em}
 .links{display:flex;gap:34px;list-style:none}
 .links a{opacity:.8;transition:opacity .2s}
 .links a:hover{opacity:1}
@@ -48,7 +48,7 @@ nav.scrolled{background:rgba(11,11,11,.92);backdrop-filter:blur(10px)}
 .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:52% 30%}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 45%,rgba(0,0,0,.85) 100%)}
 .hero .wrap{position:relative;z-index:1;width:100%;padding-bottom:clamp(36px,6vw,72px)}
-.hero h1{font:400 clamp(84px,19vw,270px)/.82 Anton,Impact,sans-serif;letter-spacing:.005em;margin:14px 0 30px}
+.hero h1{font:400 clamp(64px,12vw,168px)/.84 Anton,Impact,sans-serif;letter-spacing:.005em;margin:14px 0 30px}
 .herobar{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
 .socials{display:flex;gap:6px}
 .socials a{display:inline-flex;width:44px;height:44px;align-items:center;justify-content:center;opacity:.8;transition:opacity .2s}
@@ -56,29 +56,29 @@ nav.scrolled{background:rgba(11,11,11,.92);backdrop-filter:blur(10px)}
 .socials svg{width:20px;height:20px;fill:currentColor}
 
 /* latest release */
-.latest{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
+.latest{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
 .latest img{width:100%;height:auto;aspect-ratio:1;object-fit:cover}
 .latest .mono{color:var(--soft)}
-.latest h3{font:400 clamp(56px,8vw,120px)/.88 Anton,Impact,sans-serif;text-transform:uppercase;margin:16px 0 28px}
-.more{margin-top:clamp(72px,9vw,120px)}
+.latest h3{font:400 clamp(44px,5.2vw,76px)/.9 Anton,Impact,sans-serif;text-transform:uppercase;margin:16px 0 28px}
+.more{margin-top:clamp(56px,7vw,88px)}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.5vw,32px);list-style:none}
 .grid a{display:block}
 .grid img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;transition:opacity .25s}
 .grid a:hover img{opacity:.75}
-.grid .t{font:400 clamp(24px,2.6vw,34px)/1 Anton,Impact,sans-serif;text-transform:uppercase;margin-top:16px}
+.grid .t{font:400 clamp(18px,1.7vw,24px)/1.05 Anton,Impact,sans-serif;text-transform:uppercase;margin-top:16px}
 .grid .mono{color:var(--soft);margin-top:6px;display:block}
 
 /* mixes */
 .mixes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.5vw,32px);list-style:none}
 .mixes img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;display:block;background:#161616}
-.mixes .t{font:400 clamp(24px,2.6vw,34px)/1 Anton,Impact,sans-serif;text-transform:uppercase;margin:16px 0 14px}
+.mixes .t{font:400 clamp(18px,1.7vw,24px)/1.05 Anton,Impact,sans-serif;text-transform:uppercase;margin:16px 0 14px}
 .mixes iframe{width:100%;height:60px;border:0;display:block}
 
 /* about */
-.bio{font-size:clamp(20px,2.2vw,28px);line-height:1.45;max-width:40ch}
+.bio{font-size:clamp(17px,1.5vw,21px);line-height:1.6;max-width:56ch}
 
 /* contact */
-.mail{font:400 clamp(30px,5.5vw,80px)/1 Anton,Impact,sans-serif;text-transform:uppercase;word-break:break-word;display:inline-block;border-bottom:2px solid transparent;transition:border-color .2s}
+.mail{font:400 clamp(26px,3.8vw,52px)/1 Anton,Impact,sans-serif;text-transform:uppercase;word-break:break-word;display:inline-block;border-bottom:2px solid transparent;transition:border-color .2s}
 .mail:hover{border-color:var(--ink)}
 .ctx{margin-top:24px;color:var(--soft);line-height:1.8}
 
@@ -180,12 +180,12 @@ form button{background:none;border:0;color:var(--ink);cursor:pointer;padding:0 4
       <div class="head"><h2>Mixes</h2><a class="mono" href="https://www.mixcloud.com/DJ___Nexus/" target="_blank" rel="noopener">All on Mixcloud &rarr;</a></div>
       <ul class="mixes">
         <li>
-          <img src="https://i.ibb.co/p6NTQgsT/Chat-GPT-Image-Jan-26-2026-at-04-39-51-PM.png" alt="High Energy Graduation Party Mix cover art" loading="lazy">
+          <img src="https://i.ibb.co/p6NTQgsT/Chat-GPT-Image-Jan-26-2026-at-04-39-51-PM.png" alt="High Energy Graduation Party Mix cover art" width="1600" height="1000" loading="lazy">
           <div class="t">High Energy Graduation Party Mix</div>
           <iframe title="High Energy Graduation Party Mix on Mixcloud" src="https://www.mixcloud.com/widget/iframe/?hide_cover=1&amp;mini=1&amp;light=0&amp;feed=%2FDJ___Nexus%2Fhigh-energy-graduation-party-mix%2F" loading="lazy" allow="autoplay"></iframe>
         </li>
         <li>
-          <img src="https://i.ibb.co/27KrLzz5/Chat-GPT-Image-Feb-1-2026-at-09-36-53-PM.png" alt="Tropical Beach Mix cover art" loading="lazy">
+          <img src="https://i.ibb.co/27KrLzz5/Chat-GPT-Image-Feb-1-2026-at-09-36-53-PM.png" alt="Tropical Beach Mix cover art" width="1600" height="1000" loading="lazy">
           <div class="t">Tropical Beach Mix</div>
           <iframe title="Tropical Beach Mix on Mixcloud" src="https://www.mixcloud.com/widget/iframe/?hide_cover=1&amp;mini=1&amp;light=0&amp;feed=%2FDJ___Nexus%2Ftropical-beach-mix%2F" loading="lazy" allow="autoplay"></iframe>
         </li>
